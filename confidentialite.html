@@ -10,24 +10,41 @@
 </head>
 <body>
 <h1>Règles de confidentialité</h1>
-<p><em>Dernière mise à jour : 4 décembre 2026</em></p>
+<p><em>Dernière mise à jour : 31 décembre 2026</em></p>
 
 <h2>Qui utilise AntiPhish</h2>
-<p>AntiPhish est un outil personnel. Il est utilisé uniquement par son auteur, sur ses propres comptes de messagerie.</p>
+<p>AntiPhish est un outil personnel, non proposé au public. Il est utilisé par son auteur et, avec leur accord,
+par des membres de sa famille.</p>
 
 <h2>Données consultées</h2>
-<p>Avec l'autorisation du titulaire du compte, AntiPhish lit les en-têtes (expéditeur, objet,
-résultats d'authentification) et le texte des e-mails récents. Il le fait uniquement pour calculer un score de risque d'hameçonnage.</p>
+<p>Avec l'autorisation du titulaire du compte, AntiPhish lit les en-têtes (expéditeur, objet, résultats d'authentification),
+le texte et les liens des e-mails récents. Il lit aussi les pièces jointes de moins de 10 Mo : elles sont téléchargées en mémoire,
+jamais ouvertes ni exécutées, puis oubliées. Il le fait uniquement pour calculer un score de risque d'hameçonnage.</p>
 
 <h2>Actions effectuées</h2>
-<p>AntiPhish peut ajouter un libellé indiquant ce score et déplacer un message entre la boîte de réception et le dossier spam.
-Il ne supprime aucun message, n'ouvre aucun lien et ne télécharge aucune pièce jointe.</p>
+<p>AntiPhish ajoute un libellé indiquant le niveau de risque et peut déplacer un message de la boîte de réception vers le dossier spam.
+Il ne supprime aucun message et n'ouvre aucun lien.</p>
 
-<h2>Conservation et partage</h2>
+<h2>Services de vérification</h2>
+<p>Pour savoir si un message est dangereux, AntiPhish interroge ces services. Le texte du message, son objet et l'adresse
+de l'expéditeur ne leur sont jamais envoyés.</p>
 <ul>
-  <li>Le contenu des e-mails n'est ni stocké ni copié en dehors de la boîte mail.</li>
-  <li>Seules sont conservées des statistiques et les adresses d'expéditeurs corrigées par l'utilisateur, dans un dépôt privé.</li>
-  <li>Aucune donnée n'est vendue, partagée ou transmise à un tiers, ni utilisée pour de la publicité ou pour entraîner une IA.</li>
+  <li><strong>Google Safe Browsing</strong> reçoit l'adresse des liens, sans ce qui suit « ? » ou « # ».
+      Le chemin du lien est envoyé ; il peut parfois contenir un code personnel.</li>
+  <li><strong>VirusTotal</strong> reçoit l'empreinte (SHA-256) des pièces jointes, jamais le fichier.</li>
+  <li><strong>RDAP</strong> (rdap.org, registre des noms de domaine) reçoit le nom de domaine de l'expéditeur et des liens.</li>
+</ul>
+
+<h2>Conservation</h2>
+<ul>
+  <li>AntiPhish fonctionne sur les serveurs de GitHub. Les jetons d'accès y sont chiffrés, dans un dépôt privé.</li>
+  <li>Ce dépôt conserve des statistiques, les expéditeurs corrigés par l'utilisateur, les noms de domaine déjà vérifiés
+      et une empreinte des contacts habituels. Le texte et l'objet des messages n'y sont pas enregistrés.</li>
+  <li>Les journaux techniques masquent les noms, les adresses et les objets. Ceux créés avant le 31 décembre 2026
+      pouvaient en contenir ; GitHub les efface au bout de 90 jours.</li>
+  <li>Un récapitulatif envoyé par e-mail à l'auteur d'AntiPhish indique l'expéditeur et l'objet des messages déplacés,
+      et de ceux qui semblent rangés par erreur dans les indésirables, pour toutes les boîtes suivies.</li>
+  <li>Aucune donnée n'est vendue, ni utilisée pour de la publicité ou pour entraîner une IA.</li>
 </ul>
 
 <h2>Données Google</h2>

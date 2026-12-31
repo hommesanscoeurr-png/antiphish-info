@@ -14,17 +14,18 @@
 <h1>AntiPhish</h1>
 <p class="sub">Filtre anti-hameçonnage personnel</p>
 
-<p>AntiPhish est un outil privé, utilisé uniquement par son auteur sur ses propres boîtes mail.
+<p>AntiPhish est un outil privé, utilisé par son auteur et, avec leur accord, par des membres de sa famille.
 Il n'est pas proposé au public.</p>
 
-<p>Il analyse les en-têtes et le texte des nouveaux e-mails pour repérer les tentatives
-d'hameçonnage (phishing). Il ajoute un libellé indiquant un score de risque et déplace
+<p>Il analyse les en-têtes, le texte et les pièces jointes des nouveaux e-mails pour repérer les tentatives
+d'hameçonnage (phishing). Il ajoute un libellé indiquant le niveau de risque et déplace
 les messages les plus dangereux dans le dossier spam.</p>
 
 <ul>
-  <li>Il n'ouvre jamais les liens et ne télécharge jamais les pièces jointes.</li>
+  <li>Il n'ouvre jamais les liens. Il lit les pièces jointes en mémoire, sans jamais les ouvrir ni les garder.</li>
   <li>Il ne supprime aucun e-mail.</li>
-  <li>Il n'envoie aucune donnée à un service tiers.</li>
+  <li>Pour vérifier un message, il interroge des services de sécurité (Google Safe Browsing, VirusTotal, registre des noms de domaine).
+      Il ne leur envoie jamais le texte du message : le détail est dans les règles de confidentialité.</li>
 </ul>
 
 <p><a href="confidentialite.html">Règles de confidentialité</a></p>
